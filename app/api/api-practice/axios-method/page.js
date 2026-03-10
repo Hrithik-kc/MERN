@@ -25,6 +25,10 @@ export default function Axios_Practice() {
     }
     Action();
   }, []);
+  if(loading)
+    return(
+  <di>write the code for the skeleton loader</di>
+    )
   //   The empty array [] means:
   // "Run this effect only once when the component loads."
   // here response.data is only the data leaving out the other info like status code,header etc
